@@ -38,7 +38,7 @@ I used Linear Regression to predict monthly sales based on historical sales data
 
 ## Project File
 
-- `InsightIQ_Data_Science_Assessment.ipynb` – Contains the Python code, analysis, charts and prediction model.
+- `Datascienceproject.ipynb` – Contains the Python code, analysis, charts and prediction model.
 
 ## What I Learned
 
